@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edulla Cursos</title>
+
+    <link rel="stylesheet" href="../css/certificado.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+</head>
+
+<body>
+    <header class="navbar">
+
+        <div class="logo">
+            <a href="../pages/paginainicial.html">
+                <img src="../img/logo.png">
+            </a>
+        </div>
+
+        <div class="search-box">
+            <input type="text" placeholder="Pesquisar...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+
+        <div class="profile-area">
+
+            <a href="../pages/indexperfil.html">
+                <i class="fa-regular fa-circle-user"></i>
+                <span>Nome do Aluno</span>
+            </a>
+
+            <a href="../indexposlogin.html">
+                <i class="fa-solid fa-right-from-bracket logout"></i>
+            </a>
+
+        </div>
+
+    </header>
+    <nav class="menu">
+
+        <div class="menu-item dropdown">
+            <a href="../pages/cursos.html">Cursos</a>
+            <div class="dropdown-menu">
+                <a href="cursosoftware.html">Teste de Software</a>
+                <a href="indexcursos.html">Inteligência Artificial</a>
+                <a href="cursosql.html">SQL para Análise de Dados</a>
+                <a href="cursofrontend.html">Desenvolvimento Front-end do Zero ao Pro</a>
+                <a href="cursocybersecurity.html">Cyber Security</a>
+                <a href="cursodesenvolverdorbackendjava.html">Desenvolvedor Back-End Java</a>
+            </div>
+        </div>
+        <a href="../pages/acompanhamento.html">Acompanhamento</a>
+        <a href="indexperfil.html">Perfil</a>
+
+    </nav>
+    <main class="content">
+
+        <section class="container">
+
+            <div class="card-certificado">
+
+                <h2 class="card-title">Emitir Certificado</h2>
+
+                <label>Curso</label>
+                <div class="select-container">
+                    <select id="courseSelect">
+                        <option value="Teste de Software">Teste de Software</option>
+                        <option value="Inteligência Artificial">Inteligência Artificial Para Negócios</option>
+                        <option value="SQL para Análise de Dados">SQL para Análise de Dados</option>
+                        <option value="Desenvolvimento Front-end do Zero ao Pro">Desenvolvimento Front-end do Zero ao
+                            Pro</option>
+                        <option value="Cyber Security">Cyber Security</option>
+                        <option value="Desenvolvedor Back-End Java">Desenvolvedor Back-End Java</option>
+                    </select>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+                <div class="actions">
+                    <button id="emitirBtn">Emitir</button>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <span>© 2026 Edulla - Site de Estudos Tecnológicos</span>
+    </footer>
+
+    <script src="../js/certificado.js"></script>
+
+</body>
+
+</html>

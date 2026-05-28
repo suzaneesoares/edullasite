@@ -1,0 +1,210 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f3f3f3;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    width: 100%;
+    height: 80px;
+    background: #DBD1E5;
+    display: flex;
+    align-items: center;
+    padding-left: 25px;
+}
+
+.logo img {
+    width: 58px;
+    opacity: 0.8;
+}
+
+.container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    padding: 30px;
+}
+
+
+.left-card {
+    background: #DBD1E5;
+    padding: 14px;
+    border-radius: 6px;
+}
+
+.left-card img {
+    width: 470px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+    animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.left-card img:hover {
+    transform: scale(1.05) rotate(1deg);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    filter: brightness(1.1);
+}
+
+
+.right-card {
+    width: 500px;
+    height: 530px;
+    background: #DBD1E5;
+    border-radius: 6px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 78%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.login-box input {
+    height: 55px;
+    border: none;
+    border-radius: 6px;
+    padding-left: 16px;
+    font-size: 16px;
+    outline: none;
+    color: #777;
+}
+
+.login-box input::placeholder {
+    color: #b0b0b0;
+    font-weight: 500;
+}
+
+.google-btn {
+    height: 55px;
+    border: none;
+    border-radius: 6px;
+    background: white;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding-left: 15px;
+
+    color: #9f9f9f;
+    font-size: 15px;
+    font-weight: 500;
+
+    cursor: pointer;
+}
+
+.google-btn img {
+    width: 22px;
+}
+
+.entrar-btn {
+    width: 58%;
+    height: 58px;
+
+    margin: 20px auto 0;
+
+    border: none;
+    border-radius: 8px;
+
+    background: white;
+
+    color: #b9b9b9;
+
+    font-size: 19px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.entrar-btn:hover {
+    transform: scale(1.03);
+}
+
+.links {
+    margin-top: -5px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.link-btn {
+    background: none;
+    border: none;
+    color: #9f76c6;
+    font-size: 10px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: underline;
+    margin: 5px 0;
+}
+
+.link-btn:hover {
+    color: #7a5a9a;
+}
+
+
+.footer {
+    width: 100%;
+    height: 50px;
+
+    background: #DBD1E5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+@media(max-width:1100px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    .left-card img {
+        width: 100%;
+        max-width: 470px;
+        height: auto;
+    }
+
+    .right-card {
+        width: 100%;
+        max-width: 500px;
+    }
+
+}

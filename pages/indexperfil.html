@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edulla Perfil</title>
+    <link rel="stylesheet" href="../css/perfil.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <a href="../pages/paginainicial.html"></a>
+            <img src="../img/logo.png" alt="Logo Edulla">
+            </a>
+        </div>
+        <div class="search-box">
+            <input type="text" placeholder="Pesquisar...">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+        <div class="profile-area">
+
+            <a href="../pages/indexperfil.html">
+                <i class="fa-regular fa-circle-user"></i>
+                <span>Nome do Aluno</span>
+            </a>
+
+            <a href="../indexposlogin.html">
+                <i class="fa-solid fa-right-from-bracket logout"></i>
+            </a>
+
+        </div>
+    </header>
+
+    <nav class="menu">
+        <div class="menu-item dropdown">
+            <a href="../pages/cursos.html">Cursos</a>
+            <div class="dropdown-menu">
+                <a href="../pages/cursosoftware.html">Teste de Software</a>
+                <a href="indexcursos.html">Inteligência Artificial</a>
+                <a href="../pages/cursosql.html">SQL para Análise de Dados</a>
+                <a href="../pages/cursofrontend.html">Desenvolvimento Front-end do Zero ao Pro</a>
+                <a href="../pages/cursocybersecurity.html">Cyber Security</a>
+                <a href="../pages/cursodesenvolverdorbackendjava.html">Desenvolvedor Back-End Java</a>
+            </div>
+        </div>
+        <a href="../pages/acompanhamento.html">Acompanhamento</a>
+        <a href="../pages/certificado.html">Certificados</a>
+    </nav>
+    <main class="profile-container">
+        <aside class="sidebar-profile">
+            <div class="profile-avatar-container">
+                <img src="../img/aluna.png" alt="Foto da Aluna" class="profile-avatar">
+            </div>
+            <h2 class="student-name">Nome da Aluna</h2>
+            <p class="student-email">nomedaaluna@gmail.com</p>
+        </aside>
+
+
+        <section class="chat-section">
+            <div class="chat-header">
+                <img src="../img/chat.png" alt="Ícone Chat" class="chat-icon">
+                <h3>Bate-papo com IA</h3>
+            </div>
+
+            <div class="chat-window" id="chat-window">
+
+                <div class="message ia-message">
+                    Olá! Sou a Edulla, sua IA de estudos tech. Percebi que você concluiu o módulo de HTML e CSS. Quer
+                    começar a praticar com um mini-desafio ou tem alguma dúvida?
+                </div>
+
+
+                <div class="message user-message">
+                    Oi, Edulla! Eu estava mesmo pensando nisso. Acho que prefiro começar o desafio para consolidar o que
+                    aprendi.
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <input type="text" id="ia-input" placeholder="Faça sua pesquisa">
+                <button id="send-btn"><img src="../img/enviarr.png" alt="Enviar"></button>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <span>© 2026 Edulla - Site de Estudos Tecnológicos</span>
+    </footer>
+
+    <script src="../js/perfil.js"></script>
+</body>
+
+</html>

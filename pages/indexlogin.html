@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edulla</title>
+
+    <link rel="stylesheet" href="../css/loginsu.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+
+        <div class="logo">
+            <img src="../img/logo.png">
+        </div>
+
+    </header>
+    <main class="container">
+
+        <section class="left-card">
+
+            <img src="../img/loginsu.png">
+
+        </section>
+
+        <section class="right-card">
+
+            <div class="login-box">
+
+                <input type="email" id="email" placeholder="Digite seu Email">
+
+                <input type="password" id="senha" placeholder="Digite sua Senha">
+
+                <button class="google-btn" onclick="loginGoogle()">
+
+                    <img src="../img/google.png">
+
+                    Continue com o Google
+
+                </button>
+
+                <button class="entrar-btn" onclick="window.location.href='../pages/paginainicial.html'">
+                    ENTRAR
+                </button>
+                <div class="links">
+                    <button class="link-btn" onclick="window.location.href='esqueci-senha.html'">Esqueci a
+                        senha</button>
+                    <button class="link-btn" onclick="window.location.href='cadastro.html'">Não possui uma conta?
+                        Cadastre-se</button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <span>© 2026 Edulla - Site de Estudos Tecnológicos</span>
+    </footer>
+
+    <script src="../js/script.js"></script>
+
+</body>
+
+</html>
